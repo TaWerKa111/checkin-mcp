@@ -1,0 +1,42 @@
+# Check-in MCP
+
+Check-in MCP gives a Model Context Protocol client read-only access to an existing Check-in garage database over stdio. The database must already exist and contain an initialized garage.
+
+## Build
+
+Use Go 1.26 or newer.
+
+```sh
+CGO_ENABLED=0 go build -o ./bin/checkin-mcp ./cmd/checkin-mcp
+```
+
+## Connect a client
+
+Point `DATA_DIR` at the directory containing `checkin.sqlite`. The process needs the same file access as a SQLite reader, including access to any WAL and SHM files. Keep the database on its backend host if the garage runs remotely. An MCP client can launch `checkin-mcp` on that host over SSH using a trusted host key and a restricted account or forced command.
+
+For clients that accept an `mcpServers` configuration, use absolute paths:
+
+```json
+{
+  "mcpServers": {
+    "checkin": {
+      "command": "/absolute/path/to/checkin-mcp",
+      "env": {
+        "DATA_DIR": "/absolute/path/to/garage-data"
+      }
+    }
+  }
+}
+```
+
+## Tools
+
+| Tool | Result |
+| --- | --- |
+| `get_car` | Car description, odometer and fuel statistics |
+| `get_maintenance` | Maintenance and document deadlines |
+| `list_open_issues` | Open vehicle issues |
+| `get_expense_summary` | Expenses grouped by category for a month |
+| `search_journal` | Expenses and service logs filtered by text, dates, scope or category |
+
+Monetary fields ending in `Kopecks` are integers. The monthly summary accepts `YYYY-MM` and defaults to the current month on the server. Journal totals cover the returned expenses.

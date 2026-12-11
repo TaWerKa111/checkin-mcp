@@ -1,0 +1,12 @@
+/bin/
+/checkin-mcp
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+/data/
+/backups/

@@ -47,6 +47,17 @@ Monetary fields ending in `Kopecks` are integers. The monthly summary accepts `Y
 
 ---
 
+## More from DADG Labs
+
+- [LocalLLMBar](https://github.com/dadg-tech/LocalLLMBar) — Monitor and unload local LLMs on Apple Silicon
+- [MicPin (SteadyMic)](https://github.com/TaWerKa111/MicPin) — Keep your preferred mic selected when AirPods connect
+- [handy-ru-mlx](https://github.com/dadg-tech/handy-ru-mlx) — Local Russian dictation on Apple Silicon
+- [local-kb](https://github.com/dadg-tech/local-kb) — Local knowledge base for coding agents
+- [sync-harnesses](https://github.com/dadg-tech/sync-harnesses) — Sync coding-agent rules and MCP configs
+- [Корзина](https://github.com/dadg-tech/vkusvill-codex-marketplace) — Grocery lists and shopping comparisons in Codex
+
+[All DADG Labs projects](https://dadg-tech.github.io)
+
 ## Support
 
 **checkin-mcp** is free and open-source — please use it with Claude, Codex, or any MCP client.

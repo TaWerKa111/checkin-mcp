@@ -1,5 +1,9 @@
 # Check-in MCP
 
+[![Discussions](https://img.shields.io/badge/GitHub-Discussions-9cff48?style=flat-square&logo=github&logoColor=black)](https://github.com/dadg-tech/checkin-mcp/discussions) [![Support via Tribute](https://img.shields.io/badge/Support-Tribute-22b8ff?style=flat-square&logo=telegram&logoColor=white)](https://web.tribute.tg/d/WNc)
+
+> **Free, read-only & open-source — connect your garage in a minute and use it!** Questions or tool ideas? Open a thread in [Discussions](https://github.com/dadg-tech/checkin-mcp/discussions).
+
 Check-in MCP gives a Model Context Protocol client read-only access to an existing Check-in garage database over stdio. The database must already exist and contain an initialized garage.
 
 ## Build
@@ -40,3 +44,11 @@ For clients that accept an `mcpServers` configuration, use absolute paths:
 | `search_journal` | Expenses and service logs filtered by text, dates, scope or category |
 
 Monetary fields ending in `Kopecks` are integers. The monthly summary accepts `YYYY-MM` and defaults to the current month on the server. Journal totals cover the returned expenses.
+
+---
+
+## Support
+
+**checkin-mcp** is free and open-source — please use it with Claude, Codex, or any MCP client.
+
+If it makes tracking your car easier, you can support the project via **[Tribute](https://web.tribute.tg/d/WNc)** ([open in Telegram](https://t.me/tribute/app?startapp=dWNc)) ☕

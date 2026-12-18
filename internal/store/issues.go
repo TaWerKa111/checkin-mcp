@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"errors"
 
-	"github.com/TaWerKa111/checkin-mcp/internal/domain"
+	"github.com/dadg-tech/checkin-mcp/internal/domain"
 )
 
 const issueColumns = `id, title, description, severity, status, reported_date, reported_odometer_km,

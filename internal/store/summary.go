@@ -6,7 +6,7 @@ import (
 	"math/big"
 	"sort"
 
-	"github.com/TaWerKa111/checkin-mcp/internal/domain"
+	"github.com/dadg-tech/checkin-mcp/internal/domain"
 )
 
 func (s *Store) Summary(ctx context.Context, month string) (domain.Summary, error) {

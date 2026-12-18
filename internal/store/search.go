@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/TaWerKa111/checkin-mcp/internal/domain"
+	"github.com/dadg-tech/checkin-mcp/internal/domain"
 )
 
 func (s *Store) Search(ctx context.Context, filter domain.SearchFilter) (domain.SearchResult, error) {

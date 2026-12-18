@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"errors"
 
-	"github.com/TaWerKa111/checkin-mcp/internal/domain"
+	"github.com/dadg-tech/checkin-mcp/internal/domain"
 )
 
 const maintenanceColumns = `id, kind, title, notes, interval_months, interval_km, last_done_date,

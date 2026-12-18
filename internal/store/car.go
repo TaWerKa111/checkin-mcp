@@ -3,7 +3,7 @@ package store
 import (
 	"context"
 
-	"github.com/TaWerKa111/checkin-mcp/internal/domain"
+	"github.com/dadg-tech/checkin-mcp/internal/domain"
 )
 
 func (s *Store) Car(ctx context.Context) (domain.Car, error) {

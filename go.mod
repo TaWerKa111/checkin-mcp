@@ -1,4 +1,4 @@
-module github.com/TaWerKa111/checkin-mcp
+module github.com/dadg-tech/checkin-mcp
 
 go 1.26.0
 

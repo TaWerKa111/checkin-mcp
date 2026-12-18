@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"errors"
 
-	"github.com/TaWerKa111/checkin-mcp/internal/domain"
+	"github.com/dadg-tech/checkin-mcp/internal/domain"
 )
 
 const expenseSelectColumns = `e.id, e.entry_date, e.category, e.amount_kopecks, e.liters_ml, e.odometer_km, e.comment, e.source,

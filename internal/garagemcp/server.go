@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/TaWerKa111/checkin-mcp/internal/store"
+	"github.com/dadg-tech/checkin-mcp/internal/store"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 )
 

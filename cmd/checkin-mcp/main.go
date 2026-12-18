@@ -10,8 +10,8 @@ import (
 	"path/filepath"
 	"syscall"
 
-	"github.com/TaWerKa111/checkin-mcp/internal/garagemcp"
-	"github.com/TaWerKa111/checkin-mcp/internal/store"
+	"github.com/dadg-tech/checkin-mcp/internal/garagemcp"
+	"github.com/dadg-tech/checkin-mcp/internal/store"
 )
 
 func main() {
